@@ -6,7 +6,7 @@
 # Platform    HackerRank
 # Language    python3
 # Status      Accepted
-# Submitted   2026-12-03, 08:09 p.m.
+# Submitted   2026-12-04, 10:49 p.m.
 # ──────────────────────────────────────────────────
 
 if __name__ == '__main__':
