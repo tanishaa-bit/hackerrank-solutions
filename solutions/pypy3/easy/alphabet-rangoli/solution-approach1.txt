@@ -1,0 +1,23 @@
+# ──────────────────────────────────────────────────
+# Link        https://www.hackerrank.com/challenges/alphabet-rangoli/problem?isFullScreen=true
+# Problem     Alphabet Rangoli
+# Difficulty  Easy
+# Subdomain   Strings
+# Platform    HackerRank
+# Language    pypy3
+# Status      Accepted
+# Submitted   2026-12-15, 09:23 p.m.
+# ──────────────────────────────────────────────────
+
+def print_rangoli(size):
+    a = "abcdefghijklmnopqrstuvwxyz"
+    rows = []
+
+    for i in range(size):
+        s = a[i:size]
+        line = "-".join(s[::-1] + s[1:])
+        rows.append(line.center(4 * size - 3, "-"))
+
+    print("\n".join(rows[::-1] + rows[1:]))
+    # your code goes here
+
