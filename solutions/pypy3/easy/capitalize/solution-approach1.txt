@@ -1,0 +1,17 @@
+# ──────────────────────────────────────────────────
+# Link        https://www.hackerrank.com/challenges/capitalize/problem?isFullScreen=true
+# Problem     Capitalize!
+# Difficulty  Easy
+# Subdomain   Strings
+# Platform    HackerRank
+# Language    pypy3
+# Status      Accepted
+# Submitted   2026-12-15, 09:45 p.m.
+# ──────────────────────────────────────────────────
+
+
+def solve(s):
+    return ' '.join(word.capitalize() for word in s.split(' '))
+# Complete the solve function below.
+
+
