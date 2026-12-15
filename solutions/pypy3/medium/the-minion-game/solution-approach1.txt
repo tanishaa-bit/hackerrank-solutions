@@ -1,0 +1,29 @@
+# ──────────────────────────────────────────────────
+# Link        https://www.hackerrank.com/challenges/the-minion-game/problem?isFullScreen=true
+# Problem     The Minion Game
+# Difficulty  Medium
+# Subdomain   Strings
+# Platform    HackerRank
+# Language    pypy3
+# Status      Accepted
+# Submitted   2026-12-15, 09:45 p.m.
+# ──────────────────────────────────────────────────
+
+def minion_game(string):
+    kevin = stuart = 0
+    n = len(string)
+
+    for i in range(n):
+        if string[i] in "AEIOU":
+            kevin += n - i
+        else:
+            stuart += n - i
+
+    if kevin > stuart:
+        print("Kevin", kevin)
+    elif stuart > kevin:
+        print("Stuart", stuart)
+    else:
+        print("Draw")
+    # your code goes here
+
