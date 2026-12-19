@@ -1,0 +1,16 @@
+# ──────────────────────────────────────────────────
+# Link        https://www.hackerrank.com/challenges/polar-coordinates/problem?isFullScreen=true
+# Problem     Polar Coordinates
+# Difficulty  Easy
+# Subdomain   Math
+# Platform    HackerRank
+# Language    pypy3
+# Status      Accepted
+# Submitted   2026-12-19, 10:59 p.m.
+# ──────────────────────────────────────────────────
+
+import cmath
+
+z = complex(input())
+print(abs(z))
+print(cmath.phase(z))
