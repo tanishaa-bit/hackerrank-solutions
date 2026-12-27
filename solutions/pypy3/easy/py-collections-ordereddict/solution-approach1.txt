@@ -1,0 +1,24 @@
+# ──────────────────────────────────────────────────
+# Link        https://www.hackerrank.com/challenges/py-collections-ordereddict/problem?isFullScreen=true
+# Problem     Collections.OrderedDict()
+# Difficulty  Easy
+# Subdomain   Collections
+# Platform    HackerRank
+# Language    pypy3
+# Status      Accepted
+# Submitted   2026-12-27, 08:01 p.m.
+# ──────────────────────────────────────────────────
+
+from collections import OrderedDict
+
+n = int(input())
+items = OrderedDict()
+
+for _ in range(n):
+    line = input().rsplit(' ', 1)
+    item_name = line[0]
+    price = int(line[1])
+    items[item_name] = items.get(item_name, 0) + price
+
+for item_name, net_price in items.items():
+    print(f"{item_name} {net_price}")
