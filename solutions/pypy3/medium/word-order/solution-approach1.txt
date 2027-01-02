@@ -1,0 +1,32 @@
+# ──────────────────────────────────────────────────
+# Link        https://www.hackerrank.com/challenges/word-order/problem?isFullScreen=true
+# Problem     Word Order
+# Difficulty  Medium
+# Subdomain   Collections
+# Platform    HackerRank
+# Language    pypy3
+# Status      Accepted
+# Submitted   2027-01-02, 07:43 p.m.
+# ──────────────────────────────────────────────────
+
+from collections import OrderedDict
+import sys
+
+
+def main():
+  data = sys.stdin.read().split()
+  if not data:
+    return
+
+  n = int(data[0])
+  counts = OrderedDict()
+
+  for word in data[1 : n + 1]:
+    counts[word] = counts.get(word, 0) + 1
+
+  print(len(counts))
+  print(" ".join(map(str, counts.values())))
+
+
+if __name__ == "__main__":
+  main()
